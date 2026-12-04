@@ -1,0 +1,74 @@
+{
+  "overall": {
+    "n_docs": 300,
+    "micro_precision": 0.9898161244695898,
+    "micro_recall": 0.992905788876277,
+    "micro_f1": 0.9913585493695992,
+    "doc_exact_match": 0.96,
+    "json_valid_rate": 0.9933333333333333,
+    "per_field_f1": {
+      "patient_name": 0.9966555183946488,
+      "patient_dob": 0.9966555183946488,
+      "member_id": 0.9925093632958802,
+      "payer": 0.9966555183946488,
+      "provider_npi": 0.9966555183946488,
+      "date_of_service": 0.9966555183946488,
+      "total_charge": 0.9966555183946488,
+      "diagnosis_codes": 0.978275181040158,
+      "service_lines": 0.991537376586742
+    },
+    "avg_latency_s": 2.044658736370014,
+    "avg_output_tokens": 197.43,
+    "avg_gen_tps": 104.40400209345049,
+    "docs_per_minute": 29.34475026699127,
+    "retry_rate": 0.03666666666666667
+  },
+  "in_dist": {
+    "n_docs": 150,
+    "micro_precision": 0.9852272727272727,
+    "micro_recall": 0.9942660550458715,
+    "micro_f1": 0.9897260273972602,
+    "doc_exact_match": 0.98,
+    "json_valid_rate": 0.9933333333333333,
+    "per_field_f1": {
+      "patient_name": 0.9966555183946488,
+      "patient_dob": 0.9966555183946488,
+      "member_id": 0.996282527881041,
+      "payer": 0.9966555183946488,
+      "provider_npi": 0.9966555183946488,
+      "date_of_service": 0.9966555183946488,
+      "total_charge": 0.9966555183946488,
+      "diagnosis_codes": 0.9623655913978495,
+      "service_lines": 0.9985652797704447
+    },
+    "avg_latency_s": 1.9156405721599852,
+    "avg_output_tokens": 183.46,
+    "avg_gen_tps": 104.09049063771259,
+    "docs_per_minute": 31.32111569987623,
+    "retry_rate": 0.02
+  },
+  "held_out": {
+    "n_docs": 150,
+    "micro_precision": 0.9943661971830986,
+    "micro_recall": 0.9915730337078652,
+    "micro_f1": 0.9929676511954993,
+    "doc_exact_match": 0.94,
+    "json_valid_rate": 0.9933333333333333,
+    "per_field_f1": {
+      "patient_name": 0.9966555183946488,
+      "patient_dob": 0.9966555183946488,
+      "member_id": 0.9886792452830188,
+      "payer": 0.9966555183946488,
+      "provider_npi": 0.9966555183946488,
+      "date_of_service": 0.9966555183946488,
+      "total_charge": 0.9966555183946488,
+      "diagnosis_codes": 0.9935483870967742,
+      "service_lines": 0.984743411927878
+    },
+    "avg_latency_s": 2.173676900580043,
+    "avg_output_tokens": 211.4,
+    "avg_gen_tps": 104.71751354918835,
+    "docs_per_minute": 27.602998395938734,
+    "retry_rate": 0.05333333333333334
+  }
+}

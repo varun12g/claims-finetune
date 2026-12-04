@@ -1,0 +1,71 @@
+{
+  "overall": {
+    "n_docs": 300,
+    "micro_precision": 0.9940187980632299,
+    "micro_recall": 0.9903518728717366,
+    "micro_f1": 0.9921819474058281,
+    "doc_exact_match": 0.9233333333333333,
+    "json_valid_rate": 0.9966666666666667,
+    "per_field_f1": {
+      "patient_name": 0.9983305509181971,
+      "patient_dob": 0.9983305509181971,
+      "member_id": 0.9943925233644859,
+      "payer": 0.9983305509181971,
+      "provider_npi": 0.9415692821368947,
+      "date_of_service": 0.9983305509181971,
+      "total_charge": 0.9983305509181971,
+      "diagnosis_codes": 0.9973154362416108,
+      "service_lines": 0.9943502824858758
+    },
+    "avg_latency_s": 1.85725670059666,
+    "avg_output_tokens": 174.08666666666667,
+    "avg_gen_tps": 102.09122080367213,
+    "docs_per_minute": 32.3057119571702
+  },
+  "in_dist": {
+    "n_docs": 150,
+    "micro_precision": 0.9976905311778291,
+    "micro_recall": 0.9908256880733946,
+    "micro_f1": 0.994246260069045,
+    "doc_exact_match": 0.9666666666666667,
+    "json_valid_rate": 0.9933333333333333,
+    "per_field_f1": {
+      "patient_name": 0.9966555183946488,
+      "patient_dob": 0.9966555183946488,
+      "member_id": 0.9888475836431226,
+      "payer": 0.9966555183946488,
+      "provider_npi": 0.9832775919732442,
+      "date_of_service": 0.9966555183946488,
+      "total_charge": 0.9966555183946488,
+      "diagnosis_codes": 0.9944289693593316,
+      "service_lines": 0.99568345323741
+    },
+    "avg_latency_s": 1.84965894139333,
+    "avg_output_tokens": 172.72666666666666,
+    "avg_gen_tps": 101.97311617587218,
+    "docs_per_minute": 32.43841264855162
+  },
+  "held_out": {
+    "n_docs": 150,
+    "micro_precision": 0.9904440697020798,
+    "micro_recall": 0.9898876404494382,
+    "micro_f1": 0.9901657769036245,
+    "doc_exact_match": 0.88,
+    "json_valid_rate": 1.0,
+    "per_field_f1": {
+      "patient_name": 1.0,
+      "patient_dob": 1.0,
+      "member_id": 1.0,
+      "payer": 1.0,
+      "provider_npi": 0.9,
+      "date_of_service": 1.0,
+      "total_charge": 1.0,
+      "diagnosis_codes": 1.0,
+      "service_lines": 0.9930651872399445
+    },
+    "avg_latency_s": 1.8648544597999899,
+    "avg_output_tokens": 175.44666666666666,
+    "avg_gen_tps": 102.20932543147207,
+    "docs_per_minute": 32.17409255971383
+  }
+}

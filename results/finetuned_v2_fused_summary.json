@@ -1,0 +1,71 @@
+{
+  "overall": {
+    "n_docs": 300,
+    "micro_precision": 0.990104772991851,
+    "micro_recall": 0.9653802497162316,
+    "micro_f1": 0.9775862068965517,
+    "doc_exact_match": 0.9333333333333333,
+    "json_valid_rate": 0.9633333333333334,
+    "per_field_f1": {
+      "patient_name": 0.9813242784380306,
+      "patient_dob": 0.9813242784380306,
+      "member_id": 0.9771863117870723,
+      "payer": 0.9813242784380306,
+      "provider_npi": 0.9813242784380306,
+      "date_of_service": 0.9813242784380306,
+      "total_charge": 0.9813242784380306,
+      "diagnosis_codes": 0.9727936297279363,
+      "service_lines": 0.9734386216798276
+    },
+    "avg_latency_s": 1.9632660690100239,
+    "avg_output_tokens": 189.48666666666668,
+    "avg_gen_tps": 104.35704287911848,
+    "docs_per_minute": 30.561318685783114
+  },
+  "in_dist": {
+    "n_docs": 150,
+    "micro_precision": 0.9850488786659,
+    "micro_recall": 0.9822247706422018,
+    "micro_f1": 0.983634797588286,
+    "doc_exact_match": 0.9666666666666667,
+    "json_valid_rate": 0.98,
+    "per_field_f1": {
+      "patient_name": 0.98989898989899,
+      "patient_dob": 0.98989898989899,
+      "member_id": 0.9887640449438202,
+      "payer": 0.98989898989899,
+      "provider_npi": 0.98989898989899,
+      "date_of_service": 0.98989898989899,
+      "total_charge": 0.98989898989899,
+      "diagnosis_codes": 0.9595687331536388,
+      "service_lines": 0.9913294797687862
+    },
+    "avg_latency_s": 1.8698776407800808,
+    "avg_output_tokens": 179.74666666666667,
+    "avg_gen_tps": 104.49909401210459,
+    "docs_per_minute": 32.08766108084432
+  },
+  "held_out": {
+    "n_docs": 150,
+    "micro_precision": 0.9952857984678845,
+    "micro_recall": 0.948876404494382,
+    "micro_f1": 0.9715271786022432,
+    "doc_exact_match": 0.9,
+    "json_valid_rate": 0.9466666666666667,
+    "per_field_f1": {
+      "patient_name": 0.9726027397260273,
+      "patient_dob": 0.9726027397260273,
+      "member_id": 0.9652509652509653,
+      "payer": 0.9726027397260273,
+      "provider_npi": 0.9726027397260273,
+      "date_of_service": 0.9726027397260273,
+      "total_charge": 0.9726027397260273,
+      "diagnosis_codes": 0.9856209150326798,
+      "service_lines": 0.9557774607703282
+    },
+    "avg_latency_s": 2.0566544972399665,
+    "avg_output_tokens": 199.22666666666666,
+    "avg_gen_tps": 104.21499174613237,
+    "docs_per_minute": 29.173592395086335
+  }
+}
